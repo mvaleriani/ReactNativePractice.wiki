@@ -1,1 +1,1 @@
-Welcome to the ReactNativePractice wiki!
+Welcome to the Appraise wiki!
